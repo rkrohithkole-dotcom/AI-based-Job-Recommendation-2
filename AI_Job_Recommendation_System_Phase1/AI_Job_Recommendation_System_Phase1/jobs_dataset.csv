@@ -1,0 +1,7 @@
+
+job_title,required_skills,description
+Data Analyst,"Python, SQL, Excel, Power BI","Analyze business data and prepare reports using Python SQL and visualization tools."
+Data Scientist,"Python, Machine Learning, Statistics, Pandas","Build predictive models and analyze complex datasets."
+Machine Learning Engineer,"Python, Machine Learning, TensorFlow, Scikit-learn","Develop and deploy machine learning models."
+Python Developer,"Python, Django, Flask, SQL","Develop backend applications using Python frameworks."
+Business Analyst,"Excel, SQL, Communication, Power BI","Analyze business requirements and prepare analytical reports."

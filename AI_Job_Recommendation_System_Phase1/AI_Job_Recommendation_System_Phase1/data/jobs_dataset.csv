@@ -1,0 +1,31 @@
+job_id,job_title,required_skills,job_description
+1001,Data Analyst,Python;SQL;Excel;Power BI;Statistics,Analyze business data and create dashboards.
+1002,Junior Data Scientist,Python;SQL;Pandas;Machine Learning;Statistics;Scikit-learn,Build predictive models and analyze datasets.
+1003,Machine Learning Engineer,Python;Machine Learning;Scikit-learn;TensorFlow;Model Deployment;SQL,Develop and deploy machine learning models.
+1004,Business Analyst,Excel;SQL;Power BI;Communication;Requirements Analysis,Translate business needs into data-driven solutions.
+1005,Python Developer,Python;OOP;Git;REST API;SQL,Develop and maintain Python applications.
+1006,Data Engineer,Python;SQL;ETL;Apache Spark;Data Warehousing;Cloud,Build reliable data pipelines and data platforms.
+1007,BI Developer,SQL;Power BI;DAX;Data Modeling;Excel,Create business intelligence reports and dashboards.
+1008,NLP Engineer,Python;NLP;NLTK;spaCy;Transformers;Machine Learning,Build text processing and language AI systems.
+1009,Computer Vision Engineer,Python;OpenCV;Deep Learning;TensorFlow;PyTorch,Develop image and video analysis solutions.
+1010,AI Research Assistant,Python;Linear Algebra;Statistics;Deep Learning;Research,Assist with experiments and evaluation of AI methods.
+1011,Database Developer,SQL;PostgreSQL;Database Design;Python;Performance Tuning,Design and optimize relational databases.
+1012,Cloud Data Associate,Python;SQL;Cloud;ETL;Data Warehousing,Support cloud-based data workflows.
+1013,Data Quality Analyst,SQL;Python;Excel;Data Cleaning;Statistics,"Check data accuracy, completeness and consistency."
+1014,Product Analyst,SQL;Python;A/B Testing;Statistics;Communication,Measure product performance and user behavior.
+1015,Marketing Analyst,Excel;SQL;Power BI;Statistics;Campaign Analytics,Evaluate campaigns and marketing performance.
+1016,Operations Analyst,Excel;SQL;Python;Process Improvement;Statistics,Analyze operational processes and performance.
+1017,Research Data Analyst,Python;R;Statistics;Data Visualization;Research,Prepare and analyze research datasets.
+1018,ETL Developer,SQL;Python;ETL;Data Warehousing;Git,"Build extraction, transformation and loading workflows."
+1019,Reporting Analyst,Excel;SQL;Power BI;Data Visualization;Communication,Prepare recurring reports and business insights.
+1020,Junior Web Developer,HTML;CSS;JavaScript;Git;REST API,Build and maintain web application interfaces.
+1021,Software Test Analyst,Python;Testing;SQL;Automation;Communication,Test software and report defects.
+1022,Cybersecurity Data Analyst,Python;SQL;Statistics;Log Analysis;Security,Analyze security events and identify unusual patterns.
+1023,Financial Data Analyst,Excel;SQL;Python;Statistics;Financial Analysis,Analyze financial information and trends.
+1024,Healthcare Data Analyst,SQL;Python;Statistics;Data Cleaning;Power BI,Analyze healthcare operations and quality indicators.
+1025,Supply Chain Analyst,Excel;SQL;Python;Forecasting;Power BI,"Analyze inventory, logistics and demand patterns."
+1026,Data Visualization Analyst,Power BI;Tableau;SQL;Excel;Data Storytelling,Create clear and useful data visualizations.
+1027,Junior Statistician,R;Python;Statistics;Probability;Data Visualization,Apply statistical methods to real-world data.
+1028,MLOps Associate,Python;Git;Docker;Model Deployment;Machine Learning,"Support model packaging, deployment and monitoring."
+1029,Customer Insights Analyst,SQL;Python;Excel;NLP;Statistics,Analyze customer feedback and behavior.
+1030,Analytics Consultant,SQL;Python;Power BI;Communication;Problem Solving,Help organizations use data to solve business problems.

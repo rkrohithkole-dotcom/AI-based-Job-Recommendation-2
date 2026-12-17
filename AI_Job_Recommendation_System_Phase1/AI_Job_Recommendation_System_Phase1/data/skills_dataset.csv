@@ -1,0 +1,54 @@
+skill,category
+Python,Programming
+SQL,Database
+Excel,Analytics
+Power BI,Visualization
+Tableau,Visualization
+Statistics,Mathematics
+Pandas,Python Library
+NumPy,Python Library
+Machine Learning,AI/ML
+Scikit-learn,AI/ML
+TensorFlow,AI/ML
+PyTorch,AI/ML
+Deep Learning,AI/ML
+NLP,AI/ML
+NLTK,NLP Library
+spaCy,NLP Library
+Transformers,AI/ML
+OpenCV,Computer Vision
+HTML,Web
+CSS,Web
+JavaScript,Web
+Git,Tools
+REST API,Development
+OOP,Programming
+ETL,Data Engineering
+Apache Spark,Data Engineering
+Data Warehousing,Data Engineering
+Cloud,Cloud
+DAX,Analytics
+Data Modeling,Analytics
+Communication,Soft Skill
+Problem Solving,Soft Skill
+Requirements Analysis,Business
+A/B Testing,Analytics
+Forecasting,Analytics
+Data Cleaning,Data Preparation
+Data Visualization,Visualization
+Research,Soft Skill
+Linear Algebra,Mathematics
+Probability,Mathematics
+Docker,Tools
+Model Deployment,MLOps
+PostgreSQL,Database
+Database Design,Database
+Performance Tuning,Database
+Financial Analysis,Domain
+Campaign Analytics,Domain
+Process Improvement,Domain
+Log Analysis,Security
+Security,Domain
+Testing,Quality
+Automation,Quality
+Data Storytelling,Soft Skill
